@@ -1,11 +1,17 @@
 [
   {
-    "task": "Write a Python function that extracts the AWS account ID from an ARN (Amazon Resource Name) string. For example, from 'arn:aws:s3:::my-bucket/my-object', it should return the account ID portion."
+    "task": "Parse an AWS S3 bucket name from an S3 URI (e.g., 's3://my-bucket/path/to/file.txt') and extract only the bucket name",
+    "format": "regex",
+    "solution_criteria": "Must correctly extract bucket names from various S3 URI formats, handling URIs with and without paths, and return only the bucket name without the 's3://' prefix"
   },
   {
-    "task": "Create a JSON CloudFormation template snippet that defines an S3 bucket with versioning enabled and public access blocked."
+    "task": "Create a JSON policy document for an AWS IAM role that allows EC2 instances to assume the role and grants read-only access to a specific S3 bucket",
+    "format": "json",
+    "solution_criteria": "Must include valid AssumeRolePolicyDocument structure, correct Principal for EC2 service, and S3 read-only permissions (GetObject, ListBucket) for a specified bucket ARN"
   },
   {
-    "task": "Write a regular expression pattern that validates an AWS EC2 security group ID. It should match strings like 'sg-0123456789abcdef0' (sg- prefix followed by 17 hexadecimal characters)."
+    "task": "Write a Python function that takes an AWS CloudWatch log message timestamp in milliseconds and converts it to a human-readable ISO 8601 format string",
+    "format": "python",
+    "solution_criteria": "Must correctly convert millisecond epoch timestamps to ISO 8601 format, handle edge cases like zero or very large timestamps, and return a properly formatted string"
   }
 ]
