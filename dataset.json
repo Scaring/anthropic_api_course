@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Write a Python function that extracts the AWS account ID from an ARN (Amazon Resource Name) string. For example, from 'arn:aws:s3:::my-bucket/my-object', it should return the account ID portion."
+  },
+  {
+    "task": "Create a JSON CloudFormation template snippet that defines an S3 bucket with versioning enabled and public access blocked."
+  },
+  {
+    "task": "Write a regular expression pattern that validates an AWS EC2 security group ID. It should match strings like 'sg-0123456789abcdef0' (sg- prefix followed by 17 hexadecimal characters)."
+  }
+]
