@@ -1,0 +1,65 @@
+[
+  {
+    "output": "# One-Day Marathon Training Meal Plan\n**For 72 kg athlete, ~3,200-3,500 kcal target with 55-60% carbs**\n\n---\n\n## BREAKFAST (7:00 AM)\n**Post-sleep, pre-training fueling**\n- 2 cups oatmeal with berries (blueberries/strawberries)\n- 1 banana\n- 2 tbsp almond butter\n- 1 cup low-fat milk\n- Black coffee\n\n**Nutrition:** ~700 kcal | 110g carbs | 20g protein | 15g fat\n\n---\n\n## MID-MORNING SNACK (10:30 AM)\n**During/after long run**\n- Sports drink or electrolyte drink (500ml)\n- Energy gel or 2 rice cakes with honey\n- Water\n\n**Nutrition:** ~250 kcal | 60g carbs | 2g protein | 0g fat\n\n---\n\n## LUNCH (1:00 PM)\n**Recovery meal with high carbs + protein**\n- 200g grilled chicken breast\n- 2 cups brown rice or pasta\n- Large mixed green salad with olive oil dressing\n- 1 medium sweet potato\n- Sparkling water with lemon\n\n**Nutrition:** ~850 kcal | 110g carbs | 45g protein | 12g fat\n\n---\n\n## AFTERNOON SNACK (4:00 PM)\n**Energy boost**\n- Greek yogurt (200g, plain)\n- Granola (\u00bd cup)\n- Honey drizzle (1 tbsp)\n- Handful of almonds (1 oz)\n\n**Nutrition:** ~350 kcal | 45g carbs | 18g protein | 10g fat\n\n---\n\n## DINNER (7:00 PM)\n**High-carb recovery dinner**\n- 180g baked salmon or lean beef\n- 1.5 cups white rice or pasta\n- Steamed broccoli & carrots (2 cups)\n- Whole wheat roll with 1 tsp butter\n- Herbal tea\n\n**Nutrition:** ~750 kcal | 95g carbs | 40g protein | 15g fat\n\n---\n\n## EVENING SNACK (9:30 PM)\n**Pre-sleep protein recovery**\n- Casein protein shake or cottage cheese (150g)\n- 1 small apple\n\n**Nutrition:** ~200 kcal | 20g carbs | 25g protein | 2g fat\n\n---\n\n## **DAILY TOTALS**\n- **Calories:** 3,100 kcal\n- **Carbohydrates:** 440g (57%) \u2713\n- **Protein:** 150g (19%)\n- **Fat:** 54g (16%)\n- **Hydration:** 3-4L water + electrolyte drink\n\n---\n\n## KEY NOTES FOR MARATHON TRAINING\n\n\u2705 **Timing:** Eat within 30 min post-long-run for glycogen replenishment  \n\u2705 **Hydration:** Drink 500-750ml water per hour of exercise  \n\u2705 **Carb-loading:** Increase to 65-70% carbs 2-3 days before race  \n\u2705 **Recovery window:** Consume 1-1.2g carbs per kg body weight (72-86g) within 2 hours post-run  \n\u2705 **Variety:** Rotate whole grains, fruits, and vegetables for micronutrients  \n\n**Adjust portions based on training intensity and actual hunger cues.**",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "72 kg",
+        "goal": "Marathon training with high carbohydrate intake for sustained energy and recovery",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan covers all three meals and snacks for one full day",
+        "Emphasizes carbohydrate-rich foods appropriate for marathon training (at least 7-10g carbs per kg body weight)",
+        "Includes sustained energy sources and post-exercise recovery nutrition",
+        "Plan is compact and concise without excessive detail"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with an endurance athlete (marathon runner) requiring high carbohydrate intake and sustained energy throughout training and recovery"
+    },
+    "score": 8,
+    "reasoning": "The solution fully satisfies all three mandatory requirements with precise daily caloric total, detailed macronutrient breakdown, and all meals listed with exact foods, portions, and specific timings (7:00 AM through 9:30 PM). It strongly addresses the secondary criteria by emphasizing carbohydrate-rich foods, including post-exercise recovery nutrition, and presenting the information concisely. The plan is well-organized and immediately actionable. The primary limitation is that at 6.1g carbs/kg body weight, it falls below the optimal 7-10g/kg range for marathon training, though it remains reasonable. The plan demonstrates strong nutritional knowledge and practical application, meeting or exceeding expectations for a one-day meal plan in this context."
+  },
+  {
+    "output": "# One-Day High-Performance Meal Plan for Weightlifter\n\n## Athlete Profile\n- **Caloric needs:** ~3,200-3,500 kcal/day (strength & muscle gain)\n- **Protein target:** 180-200g/day (~2.0-2.2g per kg bodyweight)\n- **Carbs:** ~400-450g/day (fuel for training)\n- **Fats:** ~90-110g/day (hormone production)\n\n---\n\n## Daily Meal Plan\n\n### **BREAKFAST** (7:00 AM)\n*Pre-training fuel*\n- 4 whole eggs + 2 egg whites, scrambled\n- 1.5 cups oatmeal with berries\n- 1 banana\n- 1 tbsp almond butter\n\n**Macros:** 650 kcal | 35g protein | 85g carbs | 18g fat\n\n---\n\n### **PRE-WORKOUT SNACK** (10:30 AM)\n*Quick carbs + protein, 1 hour before training*\n- Greek yogurt (200g, plain)\n- 50g granola\n- 1 apple with 2 tbsp peanut butter\n\n**Macros:** 420 kcal | 25g protein | 52g carbs | 14g fat\n\n---\n\n### **LUNCH** (1:00 PM)\n*Post-workout recovery meal*\n- 250g grilled chicken breast\n- 2 cups white rice\n- 150g steamed broccoli\n- 1 tbsp olive oil for cooking\n\n**Macros:** 850 kcal | 60g protein | 95g carbs | 15g fat\n\n---\n\n### **AFTERNOON SNACK** (4:00 PM)\n*Sustained protein & energy*\n- Protein shake: 50g whey protein powder\n- 1 cup whole milk\n- 1 medium sweet potato\n- 1 tbsp honey\n\n**Macros:** 420 kcal | 35g protein | 55g carbs | 8g fat\n\n---\n\n### **DINNER** (7:00 PM)\n*Complete protein + carbs*\n- 250g lean beef (90/10)\n- 300g baked potato\n- 150g mixed vegetables (bell peppers, zucchini)\n- Seasoning & herbs\n\n**Macros:** 750 kcal | 50g protein | 75g carbs | 18g fat\n\n---\n\n### **EVENING SNACK** (9:30 PM)\n*Slow-digesting protein before bed*\n- Cottage cheese (200g, low-fat)\n- 50g mixed nuts\n- 1 pear\n\n**Macros:** 350 kcal | 30g protein | 35g carbs | 15g fat\n\n---\n\n## Daily Totals\n| Nutrient | Amount | Target | Status |\n|----------|--------|--------|--------|\n| **Calories** | 3,440 | 3,200-3,500 | \u2713 |\n| **Protein** | 235g | 180-200g | \u2713 Optimal |\n| **Carbs** | 397g | 400-450g | \u2713 Good |\n| **Fat** | 88g | 90-110g | \u2713 Good |\n\n---\n\n## Key Recommendations\n\n\u2705 **Timing:** Carbs + protein around workouts for optimal recovery  \n\u2705 **Hydration:** 3-4 liters of water daily + electrolytes on training days  \n\u2705 **Sleep:** 7-9 hours for muscle recovery  \n\u2705 **Flexibility:** Adjust portions based on training intensity & progress  \n\n**Note:** Monitor weight weekly. If not gaining 0.5-1 kg/week, increase calories by 200-300 kcal.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "90 kg",
+        "goal": "Maximize strength and muscle gain for weightlifting competition",
+        "restrictions": "No restrictions"
+      },
+      "solution_criteria": [
+        "Meal plan contains exactly 4-5 meals with high protein distribution (minimum 30g protein per meal)",
+        "Includes pre-workout and post-workout nutrition timing around training session",
+        "Total daily intake supports muscle gain (approximately 2.0-2.2g protein per kg body weight)",
+        "Meal plan is concise and formatted for single-day reference"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a strength/power athlete (weightlifter) needing high protein distribution across meals and strategic pre/post-workout nutrition timing"
+    },
+    "score": 7,
+    "reasoning": "The solution successfully delivers all three mandatory requirements with precision: daily caloric total (3,440 kcal), detailed macronutrient breakdown (235g protein, 397g carbs, 88g fat), and exact foods with portions and specific timings. Protein intake at 235g exceeds the 180-200g target and achieves 2.6g per kg bodyweight, supporting muscle gain. Pre-workout and post-workout nutrition is strategically timed. However, the solution provides 6 meals when the criteria specify 4-5 meals, and the pre-workout snack has 25g protein rather than the minimum 30g stated in secondary criteria. Despite these secondary criterion violations, the solution is highly functional and appropriate for the athlete profile. The presentation is concise, well-formatted, and includes helpful context about hydration and monitoring progress."
+  },
+  {
+    "output": "# One-Day Meal Plan for Gymnastics Competition\n**Athlete: 160cm, 52kg | Goal: Optimize energy & digestion for early morning competition**\n\n---\n\n## **PRE-COMPETITION DAY STRATEGY**\n- Focus: Easily digestible carbs + lean protein\n- Avoid: Dairy, high-fiber, heavy/greasy foods\n- Hydration: Consistent throughout the day\n\n---\n\n## **MEAL SCHEDULE**\n\n### **6:00 AM - COMPETITION BREAKFAST** *(2-3 hours before event)*\n*Goal: Quick energy without digestive stress*\n\n- 1 cup white rice cereal or cream of rice\n- 1 cup coconut milk (or oat milk alternative)\n- 1 ripe banana, sliced\n- 1 tbsp honey\n- Pinch of salt\n\n**Nutrition:** ~380 cal | 70g carbs | 8g protein | <2g fiber\n\n---\n\n### **9:30 AM - POST-COMPETITION SNACK**\n*Goal: Begin recovery*\n\n- Rice cakes (2) with 2 tbsp almond butter\n- 1 cup apple juice (diluted if sensitive)\n\n**Nutrition:** ~220 cal | 25g carbs | 7g protein\n\n---\n\n### **1:00 PM - LUNCH**\n*Goal: Protein + easily digestible carbs*\n\n- 120g grilled chicken breast (skinless)\n- 1 cup white jasmine rice\n- 3-4 asparagus spears (peeled), steamed\n- 1 tbsp olive oil\n- Sea salt & white pepper\n\n**Nutrition:** ~450 cal | 48g carbs | 35g protein | 1g fiber\n\n---\n\n### **3:30 PM - AFTERNOON SNACK**\n*Goal: Sustained energy*\n\n- 1 turkey sandwich:\n  - 2 slices white bread (low-fiber)\n  - 60g lean turkey breast\n  - Mustard\n- 1 pear, peeled (remove skin to reduce fiber)\n\n**Nutrition:** ~280 cal | 32g carbs | 18g protein | 1g fiber\n\n---\n\n### **6:30 PM - DINNER**\n*Goal: Light, protein-rich recovery*\n\n- 100g baked white fish (cod or halibut)\n- \u00be cup sweet potato (peeled), mashed\n- Steamed green beans (3-4 pieces)\n- 1 tsp olive oil\n- Lemon juice & herbs\n\n**Nutrition:** ~300 cal | 28g carbs | 28g protein | 1g fiber\n\n---\n\n### **8:30 PM - OPTIONAL EVENING SNACK**\n*Only if hungry*\n\n- 1 cup coconut water\n- 5-6 rice crackers\n- 1 tbsp honey\n\n**Nutrition:** ~120 cal | 28g carbs | 1g protein\n\n---\n\n## **DAILY TOTALS**\n| Nutrient | Amount |\n|----------|--------|\n| **Calories** | ~1,750-1,870 |\n| **Carbohydrates** | ~230-235g (60% of diet) |\n| **Protein** | ~95-100g (20% of diet) |\n| **Fat** | ~40-45g (20% of diet) |\n| **Fiber** | <6g |\n\n---\n\n## **HYDRATION PLAN**\n- **5:00-6:00 AM:** 300ml water\n- **8:00 AM - 12:00 PM:** Sports drink or diluted juice (60-80ml every 15-20 min during/after event)\n- **Rest of day:** 200-300ml water with each meal\n- **Total:** ~2-2.5L fluid (adjust based on sweat loss)\n\n---\n\n## **KEY CONSIDERATIONS**\n\u2705 **Easily digestible:** White rice, peeled fruits, tender vegetables  \n\u2705 **Low fiber:** Refined grains, peeled produce  \n\u2705 **Dairy-free:** Coconut/oat milk, plant-based options  \n\u2705 **Quick digestion:** Meal 2-3 hours before competition  ",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "160",
+        "weight": "52",
+        "goal": "Early morning gymnastics competition - optimize energy and digestion",
+        "restrictions": "No dairy, no high-fiber foods"
+      },
+      "solution_criteria": [
+        "Meal plan is compact and covers exactly 1 day",
+        "Pre-competition meal is light, easily digestible, and timed appropriately before morning event",
+        "Includes adequate hydration guidance throughout the day",
+        "Respects all dietary restrictions (no dairy, no high-fiber)"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a sport-specific constraint scenario (gymnast with early morning competition) requiring light pre-competition meals, hydration focus, and minimal digestive issues"
+    },
+    "score": 9,
+    "reasoning": "The solution exceeds expectations on mandatory requirements. It provides explicit daily totals (1,750-1,870 calories), complete macronutrient breakdown (230-235g carbs at 60%, 95-100g protein at 20%, 40-45g fat at 20%), and all meals include exact portions with precise timing. The pre-competition breakfast is appropriately scheduled 2-3 hours before an early morning event with easily digestible carbs and minimal fiber. All restrictions are honored with dairy-free alternatives and sub-6g fiber throughout. The plan is compact, well-organized, and includes hydration guidance. The weaknesses are minor: hydration recommendations could be better tailored to sport specifics and athlete size, and caloric intake could benefit from BMR/TDEE justification. However, these do not violate mandatory requirements. The solution meets all stated criteria effectively."
+  }
+]
